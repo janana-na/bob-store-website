@@ -1,0 +1,251 @@
+:root {
+    --deep-teal: #063b4b;
+    --bright-blue: #45bbd0;
+    --warm-cream: #fff9e9;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--deep-teal);
+    background: var(--warm-cream);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background: var(--warm-cream);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.site-header {
+    background: var(--warm-cream);
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    max-width: 1280px;
+    min-height: 112px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+}
+
+.brand {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+}
+
+.brand-logo {
+    display: block;
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.search-form {
+    display: flex;
+    flex: 1;
+    max-width: 540px;
+    overflow: hidden;
+    border: 4px solid var(--deep-teal);
+    border-radius: 999px;
+    background: #fff;
+}
+
+.search-input {
+    width: 100%;
+    min-width: 0;
+    padding: 0.8rem 1.2rem;
+    border: 0;
+    outline: 0;
+    color: var(--deep-teal);
+    font: inherit;
+}
+
+.search-button {
+    padding: 0.75rem 1.3rem;
+    border: 0;
+    background: var(--deep-teal);
+    color: var(--warm-cream);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.header-actions {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.header-action {
+    font-size: 0.95rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.header-action:hover,
+.nav-link:hover {
+    color: var(--bright-blue);
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: clamp(1.5rem, 5vw, 4rem);
+    padding: 1rem 2rem;
+    background: var(--deep-teal);
+    color: var(--warm-cream);
+}
+
+.nav-link {
+    font-weight: 700;
+    transition: color 160ms ease;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.9fr);
+    align-items: center;
+    gap: 3rem;
+    max-width: 1200px;
+    min-height: 590px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.hero-copy {
+    max-width: 540px;
+}
+
+.eyebrow {
+    margin: 0 0 1rem;
+    color: var(--deep-teal);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    margin: 0;
+    color: var(--deep-teal);
+    font-size: clamp(2.6rem, 5vw, 4.5rem);
+    line-height: 1.08;
+}
+
+.hero-description {
+    max-width: 440px;
+    margin: 1.5rem 0 2rem;
+    color: var(--deep-teal);
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.shop-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.95rem 1.6rem;
+    border-radius: 999px;
+    background: var(--deep-teal);
+    color: var(--warm-cream);
+    font-weight: 700;
+    transition: background-color 160ms ease, color 160ms ease;
+}
+
+.shop-button:hover {
+    background: var(--bright-blue);
+    color: var(--deep-teal);
+}
+
+.hero-image-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image {
+    display: block;
+    width: min(100%, 430px);
+    aspect-ratio: 1;
+    border: 12px solid var(--bright-blue);
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 20px 50px rgb(6 59 75 / 14%);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
+@media (max-width: 760px) {
+    .topbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .brand-logo {
+        width: 68px;
+        height: 68px;
+    }
+
+    .search-form {
+        order: 3;
+        flex-basis: 100%;
+    }
+
+    .header-actions {
+        gap: 0.8rem;
+    }
+
+    .header-action span {
+        display: none;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        gap: 0.8rem 1.5rem;
+        padding: 1rem;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        min-height: auto;
+        padding: 3rem 1.5rem;
+        text-align: center;
+    }
+
+    .hero-copy {
+        margin: 0 auto;
+    }
+
+    .hero-description {
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .hero-image {
+        width: min(78vw, 360px);
+    }
+}
