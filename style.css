@@ -1,7 +1,7 @@
 :root {
-    --deep-teal: #063b4b;
+    --warm-cream: #063b4b;
     --bright-blue: #45bbd0;
-    --warm-cream: #fff9e9;
+    --deep-teal: #e0d7be;
     font-family: Arial, Helvetica, sans-serif;
     color: var(--deep-teal);
     background: var(--warm-cream);
@@ -140,9 +140,10 @@ a {
 
 .hero-title {
     margin: 0;
-    color: var(--deep-teal);
+    color: var(--bright-blue);
     font-size: clamp(2.6rem, 5vw, 4.5rem);
     line-height: 1.08;
+    margin-bottom: 1rem;
 }
 
 .hero-description {
